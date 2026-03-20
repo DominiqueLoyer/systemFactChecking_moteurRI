@@ -1,4 +1,4 @@
-<div align="center">
+
 [![sysCRED](https://img.shields.io/badge/sysCRED-syscred.uqam.ca-7B2D8B)](https://syscred.uqam.ca)
 ![Version](https://img.shields.io/badge/version-v2.4.1-blue?logo=github)
 [![PyPI version](https://badge.fury.io/py/syscred.svg)](https://badge.fury.io/py/syscred)
@@ -18,7 +18,7 @@
 [![Render](https://img.shields.io/badge/Deployed%20on-Render-46E3B7?logo=render)](https://isc-video-platform.onrender.com)
 [![Supabase](https://img.shields.io/badge/Database-Supabase-3ECF8E?logo=supabase)](https://supabase.com)
 ![License](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)
-</div>
+
 
 # Run and deploy your AI Studio app
 
